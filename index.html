@@ -107,6 +107,15 @@
 
             const params = new URLSearchParams(window.location.search);
             const code = params.get("code");
+            if (code === "faux") {
+    document.getElementById("resultat").innerHTML = `
+        <h1>😈 DOMMAGE !!</h1>
+        <p>Tu t'es fait avoir !</p>
+        <p>Ce QR code ne cache aucun cadeau...</p>
+        <p>Mais ne baisse pas les bras, les vrais cadeaux sont encore cachés ! 🎄</p>
+    `;
+    return;
+}
 
             const result = document.getElementById("result");
 
